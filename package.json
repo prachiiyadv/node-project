@@ -1,0 +1,10 @@
+{
+  "name": "node-jenkins-practice",
+  "version": "1.0.0",
+  "description": "Simple Node app for Jenkins CI practice",
+  "scripts": {
+    "start": "node index.js",
+    "test": "node test.js"
+  }
+}
+
